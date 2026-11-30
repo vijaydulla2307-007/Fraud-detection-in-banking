@@ -3,16 +3,14 @@
 ## Internship Details
 
 * **Internship Provider:** CODTECH
-* **Intern ID:** CITS9000
+* **Intern ID:** CITS9036
 * **Project:** Fraud Detection in Banking
 * **Domain:** Data Science and Machine Learning
 
 ## Project Overview
 ## Live Demo
 
-**Live Web Application:** https://codtech-fraud-detection-bcmqfndfpsetunhftd3xbr.streamlit.app/
 
-**GitHub Repository:** https://github.com/Akshay080107/CODTECH-Fraud-Detection
 
 
 This project uses machine learning to identify potentially fraudulent banking transactions. A Random Forest Classifier is trained using a real-world public credit card transaction dataset.
@@ -100,4 +98,4 @@ This project is an educational machine learning demonstration based on historica
 
 CODTECH Data Science Intern
 
-**Intern ID:** CITS9000
+**Intern ID:** CITS9036
